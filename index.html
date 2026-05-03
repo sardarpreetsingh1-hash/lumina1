@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lumina — Student Web Designer Portfolio</title>
+  <meta name="description" content="Lumina is a premium futuristic portfolio by a student web designer. Explore creative projects, skills, and design vision." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-gradient"></div>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="nav" id="navbar">
+    <span class="nav-brand">Lumina</span>
+    <div class="nav-links" id="navLinks">
+      <a href="#hero">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="nav-auth" id="navAuth">
+      <button class="btn-ghost" id="btnSignIn" onclick="openModal('signin')">Sign In</button>
+      <button class="btn-nav-cta" id="btnSignUp" onclick="openModal('signup')">Sign Up</button>
+      <div class="user-avatar" id="userAvatar" onclick="handleAvatarClick()" title="My Profile">U</div>
+    </div>
+    <div class="nav-toggle" id="navToggle" onclick="toggleMobileNav()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-orb"></div>
+    <img src="assets/images/hero-orb.png" alt="Lumina light orb" class="hero-orb-img" />
+    <div class="hero-content reveal">
+      <div class="hero-badge"><span class="dot"></span> Student Web Developer</div>
+      <h1>Lumina</h1>
+      <p class="tagline">Designing the Future with Code</p>
+      <p class="subtitle">Student Web Developer — Crafting premium digital experiences</p>
+      <a href="#projects" class="hero-cta"><span>Explore My Work ↓</span></a>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about" id="about">
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <span class="section-label">About Me</span>
+        <h2 class="section-title">Passion Meets Pixels</h2>
+        <p>I'm a student developer driven by a love for clean, modern web design. I believe every pixel matters — from subtle glow effects to smooth animations that bring interfaces to life.</p>
+        <p>My focus is on creating digital experiences that feel premium, intuitive, and visually striking, all while keeping code clean and maintainable.</p>
+      </div>
+      <div class="reveal">
+        <span class="section-label">Skills</span>
+        <h2 class="section-title">My Toolkit</h2>
+        <div class="skills-grid">
+          <div class="skill-card"><div class="skill-icon">⟨/⟩</div><div class="skill-name">HTML</div></div>
+          <div class="skill-card"><div class="skill-icon">🎨</div><div class="skill-name">CSS</div></div>
+          <div class="skill-card"><div class="skill-icon">⚡</div><div class="skill-name">JavaScript</div></div>
+          <div class="skill-card"><div class="skill-icon">🔥</div><div class="skill-name">Firebase</div></div>
+          <div class="skill-card"><div class="skill-icon">🤖</div><div class="skill-name">AI Tools</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section class="projects" id="projects">
+    <div class="reveal">
+      <span class="section-label">Selected Work</span>
+      <h2 class="section-title">Projects</h2>
+      <p class="section-subtitle">A curated collection of my recent web design and development work.</p>
+    </div>
+    <div class="projects-grid">
+      <div class="project-card reveal">
+        <img src="assets/images/project-1.png" alt="Neon Dashboard project" class="project-img" />
+        <div class="project-info">
+          <h3>Neon Dashboard</h3>
+          <p>A futuristic analytics dashboard with real-time data visualization and glassmorphism effects.</p>
+          <div class="project-links">
+            <a href="#" class="btn-filled">Live Demo</a>
+            <a href="#" class="btn-outline">GitHub</a>
+          </div>
+        </div>
+      </div>
+      <div class="project-card reveal">
+        <img src="assets/images/project-2.png" alt="EcoTrack project" class="project-img" />
+        <div class="project-info">
+          <h3>EcoTrack</h3>
+          <p>Sustainability tracker app with gamification, helping users reduce their carbon footprint daily.</p>
+          <div class="project-links">
+            <a href="#" class="btn-filled">Live Demo</a>
+            <a href="#" class="btn-outline">GitHub</a>
+          </div>
+        </div>
+      </div>
+      <div class="project-card reveal">
+        <img src="assets/images/project-3.png" alt="Prism UI Kit project" class="project-img" />
+        <div class="project-info">
+          <h3>Prism UI Kit</h3>
+          <p>A modular component library with dark-mode-first design tokens and customizable themes.</p>
+          <div class="project-links">
+            <a href="#" class="btn-filled">Live Demo</a>
+            <a href="#" class="btn-outline">GitHub</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact" id="contact">
+    <div class="contact-wrapper">
+      <div class="contact-info reveal">
+        <span class="section-label">Get in Touch</span>
+        <h3>Let's Build Something Together</h3>
+        <p>Have a project idea or just want to say hello? I'd love to hear from you.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" title="GitHub" id="social-github">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+          </a>
+          <a href="#" class="social-link" title="Twitter / X" id="social-twitter">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg>
+          </a>
+          <a href="#" class="social-link" title="LinkedIn" id="social-linkedin">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="#" class="social-link" title="Instagram" id="social-instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+        </div>
+      </div>
+      <form class="contact-form reveal" id="contactForm" onsubmit="handleContactSubmit(event)">
+        <div class="form-group">
+          <label for="contact-name">Name</label>
+          <input type="text" id="contact-name" placeholder="Your name" required />
+        </div>
+        <div class="form-group">
+          <label for="contact-email">Email</label>
+          <input type="email" id="contact-email" placeholder="you@example.com" required />
+        </div>
+        <div class="form-group">
+          <label for="contact-message">Message</label>
+          <textarea id="contact-message" placeholder="Tell me about your project…" required></textarea>
+        </div>
+        <button type="submit" class="btn-submit" id="contact-submit">Send Message →</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <span>© 2026 Lumina. Built with passion.</span>
+    <span>Designed by a student who dreams in code.</span>
+  </footer>
+
+  <!-- ===== AI CHATBOT ===== -->
+  <button class="chat-toggle" id="chatToggle" onclick="toggleChat()" title="Lumina AI Assistant">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+  </button>
+  <div class="chat-window" id="chatWindow">
+    <div class="chat-header">
+      <span class="dot-online"></span>
+      <span>Lumina AI</span>
+    </div>
+    <div class="chat-messages" id="chatMessages">
+      <div class="chat-msg bot">Hi, I'm Lumina AI ✨ Ask me about projects, skills, or anything about this portfolio!</div>
+    </div>
+    <div class="chat-input-area">
+      <input type="text" id="chatInput" placeholder="Ask me anything…" onkeydown="if(event.key==='Enter')sendChat()" />
+      <button onclick="sendChat()">Send</button>
+    </div>
+  </div>
+
+  <!-- ===== AUTH MODALS ===== -->
+  <div class="modal-overlay" id="signinModal">
+    <div class="modal">
+      <button class="modal-close" onclick="closeModals()">✕</button>
+      <h2>Welcome Back</h2>
+      <p class="modal-sub">Sign in to your Lumina account</p>
+      <button class="btn-google" id="google-signin" onclick="handleGoogleAuth()">
+        <svg viewBox="0 0 48 48"><path fill="#FFC107" d="M43.611 20.083H42V20H24v8h11.303c-1.649 4.657-6.08 8-11.303 8-6.627 0-12-5.373-12-12s5.373-12 12-12c3.059 0 5.842 1.154 7.961 3.039l5.657-5.657C34.046 6.053 29.268 4 24 4 12.955 4 4 12.955 4 24s8.955 20 20 20 20-8.955 20-20c0-1.341-.138-2.65-.389-3.917z"/><path fill="#FF3D00" d="M6.306 14.691l6.571 4.819C14.655 15.108 18.961 12 24 12c3.059 0 5.842 1.154 7.961 3.039l5.657-5.657C34.046 6.053 29.268 4 24 4 16.318 4 9.656 8.337 6.306 14.691z"/><path fill="#4CAF50" d="M24 44c5.166 0 9.86-1.977 13.409-5.192l-6.19-5.238A11.91 11.91 0 0 1 24 36c-5.202 0-9.619-3.317-11.283-7.946l-6.522 5.025C9.505 39.556 16.227 44 24 44z"/><path fill="#1976D2" d="M43.611 20.083H42V20H24v8h11.303a12.04 12.04 0 0 1-4.087 5.571l.003-.002 6.19 5.238C36.971 39.205 44 34 44 24c0-1.341-.138-2.65-.389-3.917z"/></svg>
+        Continue with Google
+      </button>
+      <div class="modal-divider">or</div>
+      <form onsubmit="handleEmailAuth(event,'signin')">
+        <div class="form-group"><label for="signin-email">Email</label><input type="email" id="signin-email" placeholder="you@example.com" required /></div>
+        <div class="form-group"><label for="signin-password">Password</label><input type="password" id="signin-password" placeholder="••••••••" required /></div>
+        <button type="submit" class="btn-submit">Sign In →</button>
+      </form>
+      <p class="modal-switch">Don't have an account? <a onclick="switchModal('signup')">Sign Up</a></p>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="signupModal">
+    <div class="modal">
+      <button class="modal-close" onclick="closeModals()">✕</button>
+      <h2>Create Account</h2>
+      <p class="modal-sub">Join the Lumina community</p>
+      <button class="btn-google" id="google-signup" onclick="handleGoogleAuth()">
+        <svg viewBox="0 0 48 48"><path fill="#FFC107" d="M43.611 20.083H42V20H24v8h11.303c-1.649 4.657-6.08 8-11.303 8-6.627 0-12-5.373-12-12s5.373-12 12-12c3.059 0 5.842 1.154 7.961 3.039l5.657-5.657C34.046 6.053 29.268 4 24 4 12.955 4 4 12.955 4 24s8.955 20 20 20 20-8.955 20-20c0-1.341-.138-2.65-.389-3.917z"/><path fill="#FF3D00" d="M6.306 14.691l6.571 4.819C14.655 15.108 18.961 12 24 12c3.059 0 5.842 1.154 7.961 3.039l5.657-5.657C34.046 6.053 29.268 4 24 4 16.318 4 9.656 8.337 6.306 14.691z"/><path fill="#4CAF50" d="M24 44c5.166 0 9.86-1.977 13.409-5.192l-6.19-5.238A11.91 11.91 0 0 1 24 36c-5.202 0-9.619-3.317-11.283-7.946l-6.522 5.025C9.505 39.556 16.227 44 24 44z"/><path fill="#1976D2" d="M43.611 20.083H42V20H24v8h11.303a12.04 12.04 0 0 1-4.087 5.571l.003-.002 6.19 5.238C36.971 39.205 44 34 44 24c0-1.341-.138-2.65-.389-3.917z"/></svg>
+        Continue with Google
+      </button>
+      <div class="modal-divider">or</div>
+      <form onsubmit="handleEmailAuth(event,'signup')">
+        <div class="form-group"><label for="signup-name">Full Name</label><input type="text" id="signup-name" placeholder="Your name" required /></div>
+        <div class="form-group"><label for="signup-email">Email</label><input type="email" id="signup-email" placeholder="you@example.com" required /></div>
+        <div class="form-group"><label for="signup-password">Password</label><input type="password" id="signup-password" placeholder="Create a password" required /></div>
+        <button type="submit" class="btn-submit">Create Account →</button>
+      </form>
+      <p class="modal-switch">Already have an account? <a onclick="switchModal('signin')">Sign In</a></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
